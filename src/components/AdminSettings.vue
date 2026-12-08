@@ -124,6 +124,8 @@ import BudibaseForm from './BudibaseForm.vue'
 import PlusIcon from 'vue-material-design-icons/Plus.vue'
 import FlowchartSymbol from './icons/FlowchartIcon.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 export default {
 	name: 'AdminSettings',
 

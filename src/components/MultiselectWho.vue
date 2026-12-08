@@ -59,6 +59,8 @@ import axios from '@nextcloud/axios'
 import NcAvatar from '@nextcloud/vue/components/NcAvatar'
 import NcSelect from '@nextcloud/vue/components/NcSelect'
 
+import '@nextcloud/dialogs/style.css'
+
 export default {
 	name: 'MultiselectWho',
 

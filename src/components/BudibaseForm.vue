@@ -78,6 +78,8 @@ import axios from '@nextcloud/axios'
 import AuthorizationPicker from './AuthorizationPicker.vue'
 import MultiselectWho from './MultiselectWho.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 export default {
 	name: 'BudibaseForm',
 	components: {
