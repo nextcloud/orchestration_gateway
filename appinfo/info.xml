@@ -9,7 +9,7 @@
 You can use this app to register, update and delete webhook listeners in the Nextcloud admin settings. Triggers can be set on Nextcloud events from Files, Forms, Tables, Calendar and many more. You can also configure event filters, user ID filters and choose which authorization tokens to include for every webhook. See the [webhook listeners documentation](https://docs.nextcloud.com/server/stable/admin_manual/webhook_listeners/index.html) for more information.
 
 The app includes a specialized form to easily set up webhooks with Budibase.]]></description>
-	<version>1.0.0</version>
+	<version>1.1.0</version>
 	<licence>AGPL-3.0-or-later</licence>
 	<author mail="jana.peper@nextcloud.com">Jana Peper</author>
 	<namespace>OrchestrationGateway</namespace>
@@ -21,7 +21,7 @@ The app includes a specialized form to easily set up webhooks with Budibase.]]><
 	<screenshot>https://github.com/nextcloud/orchestration_gateway/raw/main/img/Screenshot3.png</screenshot>
 	<screenshot>https://github.com/nextcloud/orchestration_gateway/raw/main/img/Screenshot4.png</screenshot>
 	<dependencies>
-		<nextcloud min-version="34" max-version="35"/>
+		<nextcloud min-version="34" max-version="36"/>
 	</dependencies>
 	<settings>
 		<admin>OCA\OrchestrationGateway\Settings\Admin</admin>
