@@ -853,6 +853,143 @@ class WebhookEventService {
 			];
 		}
 
+		if (class_exists('OCA\\Webforms\\Event\\EntryCreatedEvent')) {
+			$events[] = [
+				'name' => 'EntryCreatedEvent',
+				'description' => $this->l10n->t('A response to a form in Advanced Webforms was submitted'),
+				'path' => 'OCA\Webforms\Event\EntryCreatedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'versionId' => 'int',
+						'entryId' => 'int',
+						'submittedAt' => 'string',
+						'userId' => 'string|null',
+						'waitlisted' => 'bool',
+						'data' => 'array',
+					],
+				],
+			];
+		}
+
+		if (class_exists('OCA\\Webforms\\Event\\EntryDeletedEvent')) {
+			$events[] = [
+				'name' => 'EntryDeletedEvent',
+				'description' => $this->l10n->t('A response to a form in Advanced Webforms was deleted'),
+				'path' => 'OCA\Webforms\Event\EntryDeletedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'versionId' => 'int',
+						'entryId' => 'int',
+						'deletedBy' => 'string',
+					],
+				],
+			];
+		}
+
+		if (class_exists('OCA\\Webforms\\Event\\EntryStatusChangedEvent')) {
+			$events[] = [
+				'name' => 'EntryStatusChangedEvent',
+				'description' => $this->l10n->t('The status of a response in Advanced Webforms has changed'),
+				'path' => 'OCA\Webforms\Event\EntryStatusChangedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'versionId' => 'int',
+						'entryId' => 'int',
+						'status' => 'string|null',
+						'previousStatus' => 'string|null',
+						'changedBy' => 'string',
+					],
+				],
+			];
+		}
+
+		if (class_exists('OCA\\Webforms\\Event\\EntryPromotedEvent')) {
+			$events[] = [
+				'name' => 'EntryPromotedEvent',
+				'description' => $this->l10n->t('A response in Advanced Webforms was moved off the waiting list'),
+				'path' => 'OCA\Webforms\Event\EntryPromotedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'versionId' => 'int',
+						'entryId' => 'int',
+						'promotedBy' => 'string',
+					],
+				],
+			];
+		}
+
+		if (class_exists('OCA\\Webforms\\Event\\FormPublishedEvent')) {
+			$events[] = [
+				'name' => 'FormPublishedEvent',
+				'description' => $this->l10n->t('A form in Advanced Webforms was published'),
+				'path' => 'OCA\Webforms\Event\FormPublishedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'versionId' => 'int',
+						'versionNumber' => 'int',
+						'newVersion' => 'bool',
+						'publicToken' => 'string|null',
+					],
+				],
+			];
+		}
+
+		if (class_exists('OCA\\Webforms\\Event\\FormStatusChangedEvent')) {
+			$events[] = [
+				'name' => 'FormStatusChangedEvent',
+				'description' => $this->l10n->t('The status of a form in Advanced Webforms has changed'),
+				'path' => 'OCA\Webforms\Event\FormStatusChangedEvent',
+				'parameters' => [
+					'user' => ['uid' => 'string', 'displayName' => 'string'],
+					'time' => 'int',
+					'event' => [
+						'class' => 'string',
+						'event' => 'string',
+						'formId' => 'int',
+						'formTitle' => 'string',
+						'ownerId' => 'string',
+						'status' => 'string',
+						'previousStatus' => 'string',
+					],
+				],
+			];
+		}
+
 		return $events;
 	}
 }
